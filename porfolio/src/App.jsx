@@ -1,3 +1,7 @@
+import padel1 from "./assets/padelgo1.png"
+import padel2 from "./assets/padelgo2.png"
+import padel3 from "./assets/padelgo3.png"
+
 function App() {
 
   const scrollToProjects = () => {
@@ -17,11 +21,11 @@ function App() {
         <p className="comment">// Portfolio Profesional</p>
 
         <h1 className="main-title">
-          Desarrollo aplicaciones web y móviles que transforman ideas en productos reales.
+          Desarrollo aplicaciones web y móviles que ayudan a empresas y emprendedores a digitalizarse y crecer.
         </h1>
 
         <p className="subtitle">
-          Full Stack & Mobile Developer · React · Node.js · TypeScript · Python
+          Full Stack & Mobile Developer · React · Node.js · TypeScript · Python - JavaScript - React Native . Expo.
         </p>
 
         <div className="hero-buttons">
@@ -41,6 +45,7 @@ function App() {
 
         <div className="project-card">
           <h3>Sistema CRM / Gestión de Servicios</h3>
+
           <p>
             Plataforma integral para empresas de servicios técnicos que permite
             gestionar clientes, reclamos, tickets, asignación de técnicos,
@@ -57,7 +62,7 @@ function App() {
               Ver Código
             </a>
             <a href="#" target="_blank" rel="noreferrer">
-              Ver Demo (hacer video captura de pantalla o subirlo a youtbe ver como puta lo hago y tengo que poner el kink )
+              Ver Demo (próximamente)
             </a>
           </div>
         </div>
@@ -67,8 +72,16 @@ function App() {
       <section id="projects" className="projects">
         <h2 className="section-title">Otros Proyectos</h2>
 
+        {/* PADELGO */}
         <div className="project-card">
           <h3>PadelGo — App Móvil</h3>
+
+          <div className="gallery">
+            <img src={padel1} />
+            <img src={padel2} />
+            <img src={padel3} />
+          </div>
+
           <p>
             Aplicación móvil desarrollada con React Native y Expo que permite
             reservar canchas de pádel, visualizar disponibilidad,
@@ -82,8 +95,10 @@ function App() {
           </div>
         </div>
 
+        {/* API */}
         <div className="project-card">
           <h3>API Gestión de Vehículos</h3>
+
           <p>
             API REST desarrollada con Node.js y Express para la gestión
             de vehículos y reclamos, con autenticación JWT y control de roles.
@@ -101,10 +116,18 @@ function App() {
       <section className="about">
         <h2 className="section-title">Sobre mí</h2>
         <p>
-          Soy desarrolladora Full Stack formada académicamente,
-          con experiencia en frontend, backend y desarrollo móvil.
-          Me enfoco en crear soluciones escalables, funcionales y bien estructuradas,
-          combinando lógica, diseño y tecnología para resolver problemas reales.
+           <p>
+  Soy desarrolladora Full Stack formada como Técnica Universitaria en Desarrollo Web,
+  con formación en tecnologías como React, Node.js, TypeScript y Python.
+
+  He realizado proyectos completos incluyendo aplicaciones móviles,
+  sistemas backend y plataformas web, combinando frontend, backend y bases de datos.
+
+  Actualmente continúo mi formación en Licenciatura en Sistemas,
+  ampliando mis conocimientos en desarrollo y tecnología.
+
+  Me enfoco en crear soluciones reales, escalables y bien estructuradas.
+</p>
         </p>
       </section>
 

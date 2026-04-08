@@ -137,3 +137,16 @@ section {
   border-top: 1px solid #30363d;
   color: #8b949e;
 }
+
+.gallery {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  margin-bottom: 15px;
+}
+
+.gallery img {
+  width: 120px;
+  border-radius: 8px;
+  border: 1px solid #30363d;
+}
